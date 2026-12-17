@@ -37,10 +37,10 @@ os_lab5/
 │   └── contracts.h
 ├── lib1/
 │   ├── implementation.cpp
-│   └── libimpl1.so
+│   
 ├── lib2/
 │   ├── implementation.cpp
-│   └── libimpl2.so
+│   
 ├── program1/
 │   └── main.cpp
 ├── program2/
